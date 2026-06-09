@@ -1,0 +1,8 @@
+{
+  "name": "browser-controller",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18.0",
+    "puppeteer-core": "^21.0.0"
+  }
+}
